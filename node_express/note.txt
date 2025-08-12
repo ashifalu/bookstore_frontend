@@ -1,0 +1,27 @@
+mvc
+----
+used for creating full stack application
+m- model
+v- view
+c- controller
+
+view = view means frontend
+eg;react ...
+
+
+node modules:
+modules are libraries
+to import : require
+    const variable = require (module)
+to export : module.exports
+    module.exports = name
+two type nodemodules
+1-builtin modules
+    -filesystem modules : it allow you to works with files in your system
+        common use:
+                1.read files :readFile()
+                2.to create a file : open()
+                3.update file : writeFile()
+                4.delete file : unlink()
+                5.rename a file : rename()
+2- costom modules
